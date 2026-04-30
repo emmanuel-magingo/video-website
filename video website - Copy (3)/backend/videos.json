@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Video 1",
+    "description": "This is video 1 🎥",
+    "src": "video1.mp4",
+    "thumb": "thumb1.jpg",
+    "likes": 0,
+    "comments": []
+  },
+  {
+    "id": 2,
+    "title": "Video 2",
+    "description": "This is video 2 🎥",
+    "src": "video2.mp4",
+    "thumb": "thumb2.jpg",
+    "likes": 0,
+    "comments": []
+  },
+  {
+    "id": 3,
+    "title": "Video 3",
+    "description": "This is video 3 🎥",
+    "src": "video3.mp4",
+    "thumb": "thumb3.jpg",
+    "likes": 0,
+    "comments": []
+  }
+]

@@ -1,0 +1,149 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #08a3c5;
+    color: #000;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Dark mode */
+body.dark-mode {
+    background: #181818;
+    color: #fff;
+}
+
+.navbar {
+    background: #111;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.navbar input {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+.navbar button {
+    margin-left: 10px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.main-wrapper {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    flex: 3;
+    text-align: center;
+}
+
+video {
+    width: 90%;
+    max-width: 600px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.controls button {
+    margin: 5px 5px 5px 0;
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background: red;
+    color: #fff;
+}
+
+.controls input[type="range"] {
+    vertical-align: middle;
+    width: 150px;
+}
+
+.progress-container {
+    width: 90%;
+    max-width: 600px;
+    margin: 10px auto;
+}
+
+.progress-container input[type="range"] {
+    width: 100%;
+}
+
+/* Buttons */
+button:hover {
+    background: darkred;
+}
+
+/* SIDEBAR */
+.sidebar {
+    flex: 1;
+    background: #900670;
+    padding: 10px;
+    border-radius: 10px;
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+body.dark-mode .sidebar {
+    background: #b7830a;
+}
+
+.sidebar h3 {
+    text-align: center;
+}
+
+/* Sidebar cards */
+.sidebar .card {
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: transform 0.3s, border 0.3s;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.sidebar .card img {
+    width: 100%;
+}
+
+.sidebar .card p {
+    margin: 5px 0;
+    text-align: center;
+}
+
+/* Hover effect */
+.sidebar .card:hover {
+    transform: scale(1.03);
+}
+
+/* Highlight active video */
+.sidebar .card.active {
+    border: 3px solid rgb(2, 142, 26);
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+    .main-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .sidebar {
+        width: 90%;
+        max-height: none;
+    }
+
+    video {
+        width: 100%;
+    }
+}
